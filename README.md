@@ -8,15 +8,19 @@ This project uses Machine Learning techniques to predict the heating load and co
 To develop a Machine Learning model that predicts building heating and cooling loads and identifies the important features influencing energy efficiency.
 
 ## 3. Dataset
+
 - **Dataset name:** Energy Efficiency
 - **Source:** UCI Machine Learning Repository
 - **Dataset file:** `ENB2012_data.xlsx`
-- **File format:** Excel (.xlsx)
+- **File format:** Excel (`.xlsx`)
 - **Number of observations:** 768
 - **Input features:** 8
 - **Target variables:** 2
-- **Dataset source link:** https://archive.ics.uci.edu/dataset/242/energy+efficiency
-The original dataset was downloaded from the UCI Machine Learning Repository and used for model training and evaluation.
+- **Dataset link:** [UCI Energy Efficiency Dataset](https://archive.ics.uci.edu/dataset/242/energy+efficiency)
+
+The dataset was created by **Athanasios Tsanas and Angeliki Xifara (2012)** and downloaded from the UCI Machine Learning Repository. It was used for model training and evaluation.
+
+**Citation:** https://doi.org/10.24432/C51307
 
 ## 4. Input Features
 - X1 – Relative Compactness
